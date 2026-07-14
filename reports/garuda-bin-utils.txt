@@ -1,0 +1,13 @@
+.[1;33mr[31mw[4;32mx[0m[33mr[1;90m-[0m[32mx[33mr[1;90m-[0m[32mx[0m [1;32m293k[0m root [34m31 Aug  2025[0m [36m/usr/bin/[1;32mgaruda-assistant[0m
+.[1;33mr[31mw[4;32mx[0m[33mr[1;90m-[0m[32mx[33mr[1;90m-[0m[32mx[0m [1;32m367k[0m root [34m 5 Nov  2025[0m [36m/usr/bin/[1;32mgaruda-boot-options[0m
+.[1;33mr[31mw[4;32mx[0m[33mr[1;90m-[0m[32mx[33mr[1;90m-[0m[32mx[0m [1;32m2.7k[0m root [34m30 Mar 01:09[0m [36m/usr/bin/[1;32mgaruda-diag[0m
+.[1;33mr[31mw[4;32mx[0m[33mr[1;90m-[0m[32mx[33mr[1;90m-[0m[32mx[0m [33m2.0M[0m root [34m31 Aug  2025[0m [36m/usr/bin/[1;32mgaruda-gamer[0m
+.[1;33mr[31mw[4;32mx[0m[33mr[1;90m-[0m[32mx[33mr[1;90m-[0m[32mx[0m [1;32m6.4k[0m root [34m21 Dec  2025[0m [36m/usr/bin/[1;32mgaruda-hardware-tool[0m
+.[1;33mr[31mw[4;32mx[0m[33mr[1;90m-[0m[32mx[33mr[1;90m-[0m[32mx[0m  [1;32m61k[0m root [34m 8 Mar 13:31[0m [36m/usr/bin/[1;32mgaruda-health[0m
+.[1;33mr[31mw[4;32mx[0m[33mr[1;90m-[0m[32mx[33mr[1;90m-[0m[32mx[0m [1;32m4.3k[0m root [34m30 Mar 01:09[0m [36m/usr/bin/[1;32mgaruda-inxi[0m
+.[1;33mr[31mw[4;32mx[0m[33mr[1;90m-[0m[32mx[33mr[1;90m-[0m[32mx[0m [1;32m388k[0m root [34m27 Oct  2025[0m [36m/usr/bin/[1;32mgaruda-network-assistant[0m
+.[1;33mr[31mw[4;32mx[0m[33mr[1;90m-[0m[32mx[33mr[1;90m-[0m[32mx[0m  [32m310[0m root [34m30 Mar 01:09[0m [36m/usr/bin/[1;32mgaruda-privatebin[0m
+.[1;33mr[31mw[4;32mx[0m[33mr[1;90m-[0m[32mx[33mr[1;90m-[0m[32mx[0m [1;32m138k[0m root [34m28 Oct  2025[0m [36m/usr/bin/[1;32mgaruda-system-maintenance[0m
+.[1;33mr[31mw[4;32mx[0m[33mr[1;90m-[0m[32mx[33mr[1;90m-[0m[32mx[0m [1;32m1.1k[0m root [34m28 Apr 23:38[0m [36m/usr/bin/[1;32mgaruda-toolbox[0m
+.[1;33mr[31mw[4;32mx[0m[33mr[1;90m-[0m[32mx[33mr[1;90m-[0m[32mx[0m [1;32m4.0k[0m root [34m24 Apr 23:04[0m [36m/usr/bin/[1;32mgaruda-update[0m
+.[1;33mr[31mw[4;32mx[0m[33mr[1;90m-[0m[32mx[33mr[1;90m-[0m[32mx[0m [1;32m293k[0m root [34m31 Aug  2025[0m [36m/usr/bin/[1;32mgaruda-welcome[0m

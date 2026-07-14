@@ -1,0 +1,3 @@
+[1;34md[33mr[31mw[32mx[0m[33mr[1;90m-[0m[32mx[33mr[1;90m-[0m[32mx[0m [1;90m-[0m root [34m31 Mar 16:33[0m [1;34mgaruda-common-settings[0m
+[1;34md[33mr[31mw[32mx[0m[33mr[1;90m-[0m[32mx[33mr[1;90m-[0m[32mx[0m [1;90m-[0m root [34m17 Mar 01:48[0m [1;34mmigrations[0m
+[1;34md[33mr[31mw[32mx[0m[33mr[1;90m-[0m[32mx[33mr[1;90m-[0m[32mx[0m [1;90m-[0m root [34m31 Oct  2025[0m [1;34mscripts[0m

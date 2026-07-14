@@ -1,0 +1,7 @@
+[1;34md[33mr[31mw[32mx[0m[33mr[1;90m-[0m[32mx[33mr[1;90m-[0m[32mx[0m    [1;90m-[0m root [34m 7 Feb 13:10[0m [1;34m.config[0m
+[1;34md[33mr[31mw[32mx[0m[33mr[1;90m-[0m[32mx[33mr[1;90m-[0m[32mx[0m    [1;90m-[0m root [34m28 Apr  2024[0m [1;34m.local[0m
+.[1;33mr[31mw[90m-[0m[33mr[1;90m--[0m[33mr[1;90m--[0m   [32m21[0m root [34m11 Dec  2025[0m .bash_logout
+.[1;33mr[31mw[90m-[0m[33mr[1;90m--[0m[33mr[1;90m--[0m   [32m57[0m root [34m11 Dec  2025[0m .bash_profile
+.[1;33mr[31mw[90m-[0m[33mr[1;90m--[0m[33mr[1;90m--[0m  [32m172[0m root [34m11 Dec  2025[0m .bashrc
+.[1;33mr[31mw[90m-[0m[33mr[1;90m--[0m[33mr[1;90m--[0m [1;32m3.0k[0m root [34m11 Oct  2025[0m .bashrc_garuda
+.[1;33mr[31mw[90m-[0m[33mr[1;90m--[0m[33mr[1;90m--[0m  [32m469[0m root [34m19 May  2025[0m .xinitrc

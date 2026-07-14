@@ -1,0 +1,11 @@
+connect.mdns_devices="[]"
+connect.dial_devices="[]"
+audio.crossfade_v2=true
+audio.sync_bitrate_enumeration=4
+audio.play_bitrate_non_metered_migrated=true
+audio.normalize_v2=false
+ui.minimize_to_tray=true
+audio.crossfade.time_v2=3227
+ui.hide_hpto=true
+app.browser.zoom-level=-50
+app.player.volume=26163

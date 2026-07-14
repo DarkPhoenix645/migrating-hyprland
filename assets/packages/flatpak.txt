@@ -1,0 +1,8 @@
+com.discordapp.Discord
+com.github.jeromerobert.pdfarranger
+com.github.tchx84.Flatseal
+com.google.Chrome
+com.slack.Slack
+eu.scarpetta.PDFMixTool
+io.github.flattool.Warehouse
+io.github.nozwock.Packet
